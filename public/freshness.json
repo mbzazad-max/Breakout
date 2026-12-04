@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-03 23:52 UTC",
- "inputs": "273b55320e00523d",
+ "generated": "2026-12-04 00:19 UTC",
+ "inputs": "84e6799b28934084",
  "source": "mbzazad-max/market-data",
  "failed": [],
- "last_result": "44 coins updated on 1D and 1W; 25 near a level also checked on 8H. Saved.",
+ "last_result": "44 coins updated on 1D and 1W; 23 near a level also checked on 8H. Saved.",
  "refused": [],
  "series": [
   {
@@ -674,163 +674,163 @@
   {
    "id": "tv/CRYPTOCAP_BTC.D/1H",
    "period_s": 3600,
-   "built_from": 1796335200,
-   "last_close": 1796338800,
-   "rows": 2255
+   "built_from": 1796338800,
+   "last_close": 1796342400,
+   "rows": 2256
   },
   {
    "id": "tv/CRYPTOCAP_BTC.D/4H",
    "period_s": 14400,
-   "built_from": 1796313600,
-   "last_close": 1796328000,
-   "rows": 2021
+   "built_from": 1796328000,
+   "last_close": 1796342400,
+   "rows": 2022
   },
   {
    "id": "tv/CRYPTOCAP_BTC/1H",
    "period_s": 3600,
-   "built_from": 1796335200,
-   "last_close": 1796338800,
-   "rows": 2351
+   "built_from": 1796338800,
+   "last_close": 1796342400,
+   "rows": 2352
   },
   {
    "id": "tv/CRYPTOCAP_BTC/4H",
    "period_s": 14400,
-   "built_from": 1796313600,
-   "last_close": 1796328000,
-   "rows": 5094
+   "built_from": 1796328000,
+   "last_close": 1796342400,
+   "rows": 5095
   },
   {
    "id": "tv/CRYPTOCAP_MEME.C/1H",
    "period_s": 3600,
-   "built_from": 1796335200,
-   "last_close": 1796338800,
-   "rows": 2351
+   "built_from": 1796338800,
+   "last_close": 1796342400,
+   "rows": 2352
   },
   {
    "id": "tv/CRYPTOCAP_MEME.C/4H",
    "period_s": 14400,
-   "built_from": 1796313600,
-   "last_close": 1796328000,
-   "rows": 3383
+   "built_from": 1796328000,
+   "last_close": 1796342400,
+   "rows": 3384
   },
   {
    "id": "tv/CRYPTOCAP_OTHERS/1H",
    "period_s": 3600,
-   "built_from": 1796335200,
-   "last_close": 1796338800,
-   "rows": 2351
+   "built_from": 1796338800,
+   "last_close": 1796342400,
+   "rows": 2352
   },
   {
    "id": "tv/CRYPTOCAP_OTHERS/4H",
    "period_s": 14400,
-   "built_from": 1796313600,
-   "last_close": 1796328000,
-   "rows": 5100
+   "built_from": 1796328000,
+   "last_close": 1796342400,
+   "rows": 5101
   },
   {
    "id": "tv/CRYPTOCAP_STABLE.C/1H",
    "period_s": 3600,
-   "built_from": 1796335200,
-   "last_close": 1796338800,
-   "rows": 2351
+   "built_from": 1796338800,
+   "last_close": 1796342400,
+   "rows": 2352
   },
   {
    "id": "tv/CRYPTOCAP_STABLE.C/4H",
    "period_s": 14400,
-   "built_from": 1796313600,
-   "last_close": 1796328000,
-   "rows": 3383
+   "built_from": 1796328000,
+   "last_close": 1796342400,
+   "rows": 3384
   },
   {
    "id": "tv/CRYPTOCAP_TOTAL/1H",
    "period_s": 3600,
-   "built_from": 1796335200,
-   "last_close": 1796338800,
-   "rows": 2351
+   "built_from": 1796338800,
+   "last_close": 1796342400,
+   "rows": 2352
   },
   {
    "id": "tv/CRYPTOCAP_TOTAL/4H",
    "period_s": 14400,
-   "built_from": 1796313600,
-   "last_close": 1796328000,
-   "rows": 5130
+   "built_from": 1796328000,
+   "last_close": 1796342400,
+   "rows": 5131
   },
   {
    "id": "tv/CRYPTOCAP_TOTAL2ES/1H",
    "period_s": 3600,
-   "built_from": 1796335200,
-   "last_close": 1796338800,
-   "rows": 2351
+   "built_from": 1796338800,
+   "last_close": 1796342400,
+   "rows": 2352
   },
   {
    "id": "tv/CRYPTOCAP_TOTAL2ES/4H",
    "period_s": 14400,
-   "built_from": 1796313600,
-   "last_close": 1796328000,
-   "rows": 5131
+   "built_from": 1796328000,
+   "last_close": 1796342400,
+   "rows": 5132
   },
   {
    "id": "tv/CRYPTOCAP_TOTAL3ES/1H",
    "period_s": 3600,
-   "built_from": 1796335200,
-   "last_close": 1796338800,
-   "rows": 2351
+   "built_from": 1796338800,
+   "last_close": 1796342400,
+   "rows": 2352
   },
   {
    "id": "tv/CRYPTOCAP_TOTAL3ES/4H",
    "period_s": 14400,
-   "built_from": 1796313600,
-   "last_close": 1796328000,
-   "rows": 5130
+   "built_from": 1796328000,
+   "last_close": 1796342400,
+   "rows": 5131
   },
   {
    "id": "tv/CRYPTOCAP_TOTALES/1H",
    "period_s": 3600,
-   "built_from": 1796335200,
-   "last_close": 1796338800,
-   "rows": 2351
+   "built_from": 1796338800,
+   "last_close": 1796342400,
+   "rows": 2352
   },
   {
    "id": "tv/CRYPTOCAP_TOTALES/4H",
    "period_s": 14400,
-   "built_from": 1796313600,
-   "last_close": 1796328000,
-   "rows": 5100
+   "built_from": 1796328000,
+   "last_close": 1796342400,
+   "rows": 5101
   },
   {
    "id": "tv/CRYPTOCAP_USDC.D/1H",
    "period_s": 3600,
-   "built_from": 1796335200,
-   "last_close": 1796338800,
-   "rows": 2255
+   "built_from": 1796338800,
+   "last_close": 1796342400,
+   "rows": 2256
   },
   {
    "id": "tv/CRYPTOCAP_USDC.D/4H",
    "period_s": 14400,
-   "built_from": 1796313600,
-   "last_close": 1796328000,
-   "rows": 2021
+   "built_from": 1796328000,
+   "last_close": 1796342400,
+   "rows": 2022
   },
   {
    "id": "tv/CRYPTOCAP_USDT.D/1H",
    "period_s": 3600,
-   "built_from": 1796335200,
-   "last_close": 1796338800,
-   "rows": 2255
+   "built_from": 1796338800,
+   "last_close": 1796342400,
+   "rows": 2256
   },
   {
    "id": "tv/CRYPTOCAP_USDT.D/4H",
    "period_s": 14400,
-   "built_from": 1796313600,
-   "last_close": 1796328000,
-   "rows": 6407
+   "built_from": 1796328000,
+   "last_close": 1796342400,
+   "rows": 6408
   },
   {
    "id": "tv/SP_SPX/1D",
    "period_s": 86400,
-   "built_from": 1796169600,
-   "last_close": 1796256000,
-   "rows": 4024
+   "built_from": 1796256000,
+   "last_close": 1796342400,
+   "rows": 4025
   },
   {
    "id": "tv/SP_SPX/1H",
