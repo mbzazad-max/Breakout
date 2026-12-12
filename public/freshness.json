@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-12 19:08 UTC",
- "inputs": "3fc1ea82671eec63",
+ "generated": "2026-12-12 20:09 UTC",
+ "inputs": "ed6ef8c9b07ccb6c",
  "source": "mbzazad-max/market-data",
  "failed": [],
- "last_result": "44 coins updated on 1D and 1W; 12 near a level also checked on 8H. Saved.",
+ "last_result": "44 coins updated on 1D and 1W; 11 near a level also checked on 8H. Saved.",
  "refused": [],
  "series": [
   {
@@ -16,16 +16,16 @@
   {
    "id": "binance/AAVEUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/AAVEUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 13498
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 13499
   },
   {
    "id": "binance/ADAUSDT/1D",
@@ -37,16 +37,16 @@
   {
    "id": "binance/ADAUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/ADAUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 18960
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 18961
   },
   {
    "id": "binance/ASTERUSDT/1D",
@@ -58,16 +58,16 @@
   {
    "id": "binance/ASTERUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/ASTERUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 2593
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 2594
   },
   {
    "id": "binance/AVAXUSDT/1D",
@@ -79,16 +79,16 @@
   {
    "id": "binance/AVAXUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/AVAXUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 13635
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 13636
   },
   {
    "id": "binance/BNBUSDT/1D",
@@ -100,16 +100,16 @@
   {
    "id": "binance/BNBUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/BNBUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 19926
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 19927
   },
   {
    "id": "binance/BTCUSDT/1D",
@@ -121,16 +121,16 @@
   {
    "id": "binance/BTCUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/BTCUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 20411
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 20412
   },
   {
    "id": "binance/DOGEUSDT/1D",
@@ -142,16 +142,16 @@
   {
    "id": "binance/DOGEUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/DOGEUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 16301
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 16302
   },
   {
    "id": "binance/ENAUSDT/1D",
@@ -163,30 +163,30 @@
   {
    "id": "binance/ENAUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/ENAUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 5906
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 5907
   },
   {
    "id": "binance/ETHBTC/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/ETHBTC/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 20615
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 20616
   },
   {
    "id": "binance/ETHUSDT/1D",
@@ -198,16 +198,16 @@
   {
    "id": "binance/ETHUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/ETHUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 20411
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 20412
   },
   {
    "id": "binance/HYPEUSDT/1D",
@@ -219,16 +219,16 @@
   {
    "id": "binance/HYPEUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 1904
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 1905
   },
   {
    "id": "binance/HYPEUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 476
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 477
   },
   {
    "id": "binance/ICPUSDT/1D",
@@ -240,16 +240,16 @@
   {
    "id": "binance/ICPUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/ICPUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 12250
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 12251
   },
   {
    "id": "binance/INJUSDT/1D",
@@ -261,16 +261,16 @@
   {
    "id": "binance/INJUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/INJUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 13461
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 13462
   },
   {
    "id": "binance/JUPUSDT/1D",
@@ -282,16 +282,16 @@
   {
    "id": "binance/JUPUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/JUPUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 6276
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 6277
   },
   {
    "id": "binance/LINKUSDT/1D",
@@ -303,16 +303,16 @@
   {
    "id": "binance/LINKUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/LINKUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 17319
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 17320
   },
   {
    "id": "binance/LTCUSDT/1D",
@@ -324,16 +324,16 @@
   {
    "id": "binance/LTCUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/LTCUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 19704
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 19705
   },
   {
    "id": "binance/NEARUSDT/1D",
@@ -345,16 +345,16 @@
   {
    "id": "binance/NEARUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/NEARUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 13503
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 13504
   },
   {
    "id": "binance/ONDOUSDT/1D",
@@ -366,16 +366,16 @@
   {
    "id": "binance/ONDOUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/ONDOUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 3661
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 3662
   },
   {
    "id": "binance/PEPEUSDT/1D",
@@ -387,16 +387,16 @@
   {
    "id": "binance/PEPEUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/PEPEUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 7902
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 7903
   },
   {
    "id": "binance/PUMPUSDT/1D",
@@ -408,16 +408,16 @@
   {
    "id": "binance/PUMPUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/PUMPUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 2743
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 2744
   },
   {
    "id": "binance/RAYUSDT/1D",
@@ -429,16 +429,16 @@
   {
    "id": "binance/RAYUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/RAYUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 11703
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 11704
   },
   {
    "id": "binance/RENDERUSDT/1D",
@@ -450,16 +450,16 @@
   {
    "id": "binance/RENDERUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/RENDERUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 5216
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 5217
   },
   {
    "id": "binance/SHIBUSDT/1D",
@@ -471,16 +471,16 @@
   {
    "id": "binance/SHIBUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/SHIBUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 5141
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 5142
   },
   {
    "id": "binance/SOLUSDT/1D",
@@ -492,16 +492,16 @@
   {
    "id": "binance/SOLUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/SOLUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 13887
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 13888
   },
   {
    "id": "binance/SUIUSDT/1D",
@@ -513,16 +513,16 @@
   {
    "id": "binance/SUIUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/SUIUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 7915
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 7916
   },
   {
    "id": "binance/TAOUSDT/1D",
@@ -534,16 +534,16 @@
   {
    "id": "binance/TAOUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/TAOUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 5851
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 5852
   },
   {
    "id": "binance/TRXUSDT/1D",
@@ -555,16 +555,16 @@
   {
    "id": "binance/TRXUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/TRXUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 5141
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 5142
   },
   {
    "id": "binance/UNIUSDT/1D",
@@ -576,16 +576,16 @@
   {
    "id": "binance/UNIUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/UNIUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 13666
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 13667
   },
   {
    "id": "binance/WLDUSDT/1D",
@@ -597,16 +597,16 @@
   {
    "id": "binance/WLDUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/WLDUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 7424
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 7425
   },
   {
    "id": "binance/XLMUSDT/1D",
@@ -618,16 +618,16 @@
   {
    "id": "binance/XLMUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/XLMUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 18695
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 18696
   },
   {
    "id": "binance/XRPUSDT/1D",
@@ -639,16 +639,16 @@
   {
    "id": "binance/XRPUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/XRPUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 18857
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 18858
   },
   {
    "id": "binance/ZECUSDT/1D",
@@ -660,16 +660,16 @@
   {
    "id": "binance/ZECUSDT/1H",
    "period_s": 3600,
-   "built_from": 1797098400,
-   "last_close": 1797102000,
-   "rows": 2064
+   "built_from": 1797102000,
+   "last_close": 1797105600,
+   "rows": 2065
   },
   {
    "id": "binance/ZECUSDT/4H",
    "period_s": 14400,
-   "built_from": 1797076800,
-   "last_close": 1797091200,
-   "rows": 16937
+   "built_from": 1797091200,
+   "last_close": 1797105600,
+   "rows": 16938
   },
   {
    "id": "tv/CRYPTOCAP_BTC.D/1H",
